@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "name": "Ahmed Hassan",
+    "email": "ahmed1@example.com",
+    "age": 20,
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "name": "Sara Ali",
+    "email": "sara2@example.com",
+    "age": 22,
+    "isActive": true
+  },
+  {
+    "id": 3,
+    "name": "Mohamed Omar",
+    "email": "mohamed3@example.com",
+    "age": 21,
+    "isActive": false
+  },
+  {
+    "id": 4,
+    "name": "Laila Khaled",
+    "email": "laila4@example.com",
+    "age": 23,
+    "isActive": true
+  },
+  {
+    "id": 5,
+    "name": "Youssef Nabil",
+    "email": "youssef5@example.com",
+    "age": 20,
+    "isActive": false
+  },
+  {
+    "id": 6,
+    "name": "Mona Samir",
+    "email": "mona6@example.com",
+    "age": 24,
+    "isActive": true
+  },
+  {
+    "id": 7,
+    "name": "Omar Adel",
+    "email": "omar7@example.com",
+    "age": 22,
+    "isActive": true
+  },
+  {
+    "id": 8,
+    "name": "Nourhan Said",
+    "email": "nourhan8@example.com",
+    "age": 21,
+    "isActive": false
+  },
+  {
+    "id": 9,
+    "name": "Hassan Fathy",
+    "email": "hassan9@example.com",
+    "age": 23,
+    "isActive": true
+  },
+  {
+    "id": 10,
+    "name": "Dina Magdy",
+    "email": "dina10@example.com",
+    "age": 20,
+    "isActive": true
+  },
+  {
+    "id": 11,
+    "name": "Ahmed Hassan",
+    "email": "ahmed@example.com",
+    "age": 22,
+    "isActive": true
+  }
+]
